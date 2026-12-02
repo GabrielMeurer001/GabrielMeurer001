@@ -7,7 +7,7 @@ I'm a Software Engineering student at UniSATC, interested in backend development
 ## Tech stack
 
 **Languages**<br>
-![Java](assets/stack/java.svg) ![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg)
+![Java](assets/stack/java.svg) ![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg) ![Rust](assets/stack/rust.svg)
 
 **Frameworks**<br>
 ![Spring Boot](assets/stack/spring-boot.svg) ![Hibernate](assets/stack/hibernate.svg) ![Next.js](assets/stack/nextjs.svg)
@@ -17,6 +17,7 @@ I'm a Software Engineering student at UniSATC, interested in backend development
 
 ## Projects
 
+- [Cerberus](https://github.com/GabrielMeurer001/cerberus-rust). Experimental Rust project for local static file analysis on Windows.
 - [Java backend exercises](https://github.com/GabrielMeurer001/backend-exer) — account and investment models, polymorphism, and automated tests with JUnit and Maven.
 
 ## Portfolio roadmap

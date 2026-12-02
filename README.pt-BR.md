@@ -7,7 +7,7 @@ Sou estudante de Engenharia de Software na UniSATC, com interesse em desenvolvim
 ## Tecnologias
 
 **Linguagens**<br>
-![Java](assets/stack/java.svg) ![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg)
+![Java](assets/stack/java.svg) ![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg) ![Rust](assets/stack/rust.svg)
 
 **Frameworks**<br>
 ![Spring Boot](assets/stack/spring-boot.svg) ![Hibernate](assets/stack/hibernate.svg) ![Next.js](assets/stack/nextjs.svg)
@@ -17,6 +17,7 @@ Sou estudante de Engenharia de Software na UniSATC, com interesse em desenvolvim
 
 ## Projetos
 
+- [Cerberus](https://github.com/GabrielMeurer001/cerberus-rust). Projeto experimental em Rust para análise estática local de arquivos no Windows.
 - [Exercícios de backend em Java](https://github.com/GabrielMeurer001/backend-exer) — modelagem de contas e investimentos, polimorfismo e testes automatizados com JUnit e Maven.
 
 ## Próximos projetos da vitrine

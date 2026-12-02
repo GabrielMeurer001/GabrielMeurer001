@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="30" viewBox="0 0 68 30" role="img" aria-label="Rust">
+  <title>Rust</title>
+  <rect width="68" height="30" rx="7" fill="#573327" />
+  <rect x="5" y="5" width="20" height="20" rx="4" fill="#ffddc9" />
+  <text x="15" y="20" text-anchor="middle" font-family="Segoe UI, Verdana, sans-serif" font-weight="700" font-size="14" fill="#573327">R</text>
+  <text x="32" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-weight="600" font-size="13" fill="#fff4ed">Rust</text>
+</svg>
