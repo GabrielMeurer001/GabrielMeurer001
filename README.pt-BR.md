@@ -18,7 +18,7 @@ Sou estudante de Engenharia de Software na UniSATC, com interesse em desenvolvim
 ## Projetos
 
 - [Cerberus](https://github.com/GabrielMeurer001/cerberus-rust). Projeto experimental em Rust para análise estática local de arquivos no Windows.
-- [Exercícios de backend em Java](https://github.com/GabrielMeurer001/backend-exer) — modelagem de contas e investimentos, polimorfismo e testes automatizados com JUnit e Maven.
+- [Lume](https://github.com/GabrielMeurer001/Lume). Aplicativo em Rust para Windows que mostra quais arquivos e pastas ocupam espaço no disco em seis visualizações interativas.
 
 ## Próximos projetos da vitrine
 

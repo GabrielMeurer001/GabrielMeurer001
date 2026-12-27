@@ -18,7 +18,7 @@ I'm a Software Engineering student at UniSATC, interested in backend development
 ## Projects
 
 - [Cerberus](https://github.com/GabrielMeurer001/cerberus-rust). Experimental Rust project for local static file analysis on Windows.
-- [Java backend exercises](https://github.com/GabrielMeurer001/backend-exer) — account and investment models, polymorphism, and automated tests with JUnit and Maven.
+- [Lume](https://github.com/GabrielMeurer001/Lume). A Rust app for Windows that shows which files and folders take up disk space in six interactive views.
 
 ## Portfolio roadmap
 
