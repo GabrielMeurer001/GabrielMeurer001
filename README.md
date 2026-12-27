@@ -1,26 +1,11 @@
-# Gabriel Meurer
+## Hi, I'm Gabriel
+
+I'm a Software Engineering student at UniSATC, in Brazil. I like backend development, applied AI and security tooling. Lately I've been building Windows apps in Rust.
+
+<table>
+<tr><th align="left">Languages</th><td><img src="assets/stack/rust.svg" alt="Rust"> <img src="assets/stack/java.svg" alt="Java"> <img src="assets/stack/python.svg" alt="Python"> <img src="assets/stack/typescript.svg" alt="TypeScript"></td></tr>
+<tr><th align="left">Frameworks</th><td><img src="assets/stack/spring-boot.svg" alt="Spring Boot"> <img src="assets/stack/hibernate.svg" alt="Hibernate"> <img src="assets/stack/nextjs.svg" alt="Next.js"></td></tr>
+<tr><th align="left">Database and tools</th><td><img src="assets/stack/postgresql.svg" alt="PostgreSQL"> <img src="assets/stack/docker.svg" alt="Docker"> <img src="assets/stack/maven.svg" alt="Maven"></td></tr>
+</table>
 
 [Leia em português](README.pt-BR.md)
-
-I'm a Software Engineering student at UniSATC, interested in backend development, applied AI and security tooling.
-
-## Tech stack
-
-**Languages**<br>
-![Java](assets/stack/java.svg) ![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg) ![Rust](assets/stack/rust.svg)
-
-**Frameworks**<br>
-![Spring Boot](assets/stack/spring-boot.svg) ![Hibernate](assets/stack/hibernate.svg) ![Next.js](assets/stack/nextjs.svg)
-
-**Database and tools**<br>
-![PostgreSQL](assets/stack/postgresql.svg) ![Docker](assets/stack/docker.svg) ![Maven](assets/stack/maven.svg)
-
-## Projects
-
-- [Cerberus](https://github.com/GabrielMeurer001/cerberus-rust). Experimental Rust project for local static file analysis on Windows.
-- [Lume](https://github.com/GabrielMeurer001/Lume). A Rust app for Windows that shows which files and folders take up disk space in six interactive views.
-
-## Portfolio roadmap
-
-- **Background CSV reports** — an API and worker for generating reports from sample data, with checks for duplicate delivery and persistent failures.
-- **Technical documentation search** — a question-and-answer tool that cites the documentation it retrieves and signals when the source material is insufficient.

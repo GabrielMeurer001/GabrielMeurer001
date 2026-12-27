@@ -1,26 +1,11 @@
-# Gabriel Meurer
+## Oi, eu sou o Gabriel
+
+Estudo Engenharia de Software na UniSATC. Gosto de backend, IA aplicada e ferramentas de segurança. Ultimamente tenho feito aplicativos para Windows em Rust.
+
+<table>
+<tr><th align="left">Linguagens</th><td><img src="assets/stack/rust.svg" alt="Rust"> <img src="assets/stack/java.svg" alt="Java"> <img src="assets/stack/python.svg" alt="Python"> <img src="assets/stack/typescript.svg" alt="TypeScript"></td></tr>
+<tr><th align="left">Frameworks</th><td><img src="assets/stack/spring-boot.svg" alt="Spring Boot"> <img src="assets/stack/hibernate.svg" alt="Hibernate"> <img src="assets/stack/nextjs.svg" alt="Next.js"></td></tr>
+<tr><th align="left">Banco e ferramentas</th><td><img src="assets/stack/postgresql.svg" alt="PostgreSQL"> <img src="assets/stack/docker.svg" alt="Docker"> <img src="assets/stack/maven.svg" alt="Maven"></td></tr>
+</table>
 
 [Read in English](README.md)
-
-Sou estudante de Engenharia de Software na UniSATC, com interesse em desenvolvimento backend, IA aplicada e ferramentas de segurança.
-
-## Tecnologias
-
-**Linguagens**<br>
-![Java](assets/stack/java.svg) ![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg) ![Rust](assets/stack/rust.svg)
-
-**Frameworks**<br>
-![Spring Boot](assets/stack/spring-boot.svg) ![Hibernate](assets/stack/hibernate.svg) ![Next.js](assets/stack/nextjs.svg)
-
-**Banco de dados e ferramentas**<br>
-![PostgreSQL](assets/stack/postgresql.svg) ![Docker](assets/stack/docker.svg) ![Maven](assets/stack/maven.svg)
-
-## Projetos
-
-- [Cerberus](https://github.com/GabrielMeurer001/cerberus-rust). Projeto experimental em Rust para análise estática local de arquivos no Windows.
-- [Lume](https://github.com/GabrielMeurer001/Lume). Aplicativo em Rust para Windows que mostra quais arquivos e pastas ocupam espaço no disco em seis visualizações interativas.
-
-## Próximos projetos da vitrine
-
-- **Relatórios CSV em segundo plano** — uma API e um worker para gerar relatórios a partir de dados de exemplo, com testes de reentrega e falhas persistentes.
-- **Busca em documentação técnica** — uma ferramenta de perguntas e respostas que cita as fontes recuperadas e indica quando o material é insuficiente.
